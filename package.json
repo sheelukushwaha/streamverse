@@ -1,0 +1,27 @@
+{
+  "name": "streamverse",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "yarn@4.9.2",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": "22.18.0"
+  },
+  "scripts": {
+    "build": "yarn workspaces foreach -pt run build",
+    "dev": "yarn workspaces foreach -pt --parallel run dev",
+    "lint": "yarn workspaces foreach -pt run lint",
+    "typecheck": "yarn workspaces foreach -pt run typecheck",
+    "test": "yarn workspaces foreach -pt run test"
+  },
+  "devDependencies": {
+    "eslint": "9.8.0",
+    "eslint-config-prettier": "9.1.0",
+    "eslint-plugin-import": "2.29.1",
+    "prettier": "3.3.3",
+    "typescript": "5.9.2"
+  }
+}

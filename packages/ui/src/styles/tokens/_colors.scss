@@ -1,0 +1,15 @@
+:root {
+  --sv-bg: #0b0b0f;
+  --sv-surface: #13131a;
+  --sv-text: #e6e6f0;
+  --sv-primary: #7c5cff;
+  --sv-accent: #00e7ff;
+  --sv-danger: #ff4d6d;
+}
+[data-theme="light"] {
+  --sv-bg: #ffffff;
+  --sv-surface: #f6f7fb;
+  --sv-text: #0c0c0e;
+  --sv-primary: #5a43e2;
+  --sv-accent: #00bcd4;
+}
